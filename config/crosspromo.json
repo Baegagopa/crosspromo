@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "global_switch": true,
   "cache_ttl_hours": 24,
   "url_bases": {
@@ -34,7 +34,8 @@
       "banner_path": "bloomrows-banner.png",
       "platforms": {
         "android": {
-          "applicationId": "com.bcscraft.bloomrows"
+          "applicationId": "com.bcscraft.bloomrows",
+          "storeUrl": "https://play.google.com/store/apps/details?id=com.bcscraft.bloomrows"
         },
         "ios": {
           "bundleId": "",
@@ -157,7 +158,7 @@
       }
     },
     {
-      "id": "hamyarn-paws",
+      "id": "hamseed-pop",
       "enabled": false,
       "app_type": "game",
       "tags": [
@@ -169,13 +170,13 @@
       ],
       "priority": 60,
       "is_featured": false,
-      "name": "Hamyarn Paws",
+      "name": "Hamseed Pop",
       "tagline": "Launch seeds from a hamster wheel cannon and merge matching ones in a cozy puzzle.",
       "icon_path": "hamyarn-paws-icon-v2.png",
       "banner_path": "hamyarn-paws-banner-v2.png",
       "platforms": {
         "android": {
-          "applicationId": "com.bcscraft.hamyarnpaws"
+          "applicationId": "com.bcscraft.hamseedpop"
         },
         "ios": {
           "bundleId": "",
@@ -192,105 +193,105 @@
           {
             "key": "en",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Launch seeds from a hamster wheel cannon and merge matching ones in a cozy puzzle."
             }
           },
           {
             "key": "ko",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "햄씨팡",
               "tagline": "햄스터 쳇바퀴 대포로 씨앗을 쏘아 같은 것끼리 합치는 캐주얼 퍼즐."
             }
           },
           {
             "key": "ja",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "ハムスターの回し車キャノンで種を飛ばして、同じものをくっつけるほっこりパズル"
             }
           },
           {
             "key": "zh-CN",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "用仓鼠跑轮大炮发射种子，在温馨益智游戏中合成相同物品。"
             }
           },
           {
             "key": "zh-TW",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "用倉鼠滾輪大砲發射種子，在溫馨益智遊戲中合成相同物品。"
             }
           },
           {
             "key": "de",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Feuere Samen aus einer Hamsterrad-Kanone und verbinde gleiche in einem gemütlichen Puzzle."
             }
           },
           {
             "key": "fr",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Lancez des graines depuis un canon-roue de hamster et fusionnez les identiques dans un puzzle cosy."
             }
           },
           {
             "key": "es",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Lanza semillas desde un cañón rueda de hámster y combina las iguales en un acogedor puzle."
             }
           },
           {
             "key": "es-419",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Lanza semillas desde un cañón rueda de hámster y fusiona las iguales en un acogedor rompecabezas."
             }
           },
           {
             "key": "pt-BR",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Lance sementes de um canhão de roda de hamster e combine as iguais em um puzzle aconchegante."
             }
           },
           {
             "key": "ru",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Запускайте семечки из хомячьей пушки-колеса и соединяйте одинаковые в уютной головоломке."
             }
           },
           {
             "key": "it",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Lancia semi da un cannone a ruota per criceti e unisci quelli uguali in un puzzle rilassante."
             }
           },
           {
             "key": "id",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Luncurkan biji dari meriam roda hamster dan gabungkan yang sama di puzzle yang nyaman."
             }
           },
           {
             "key": "tr",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Bu sıcacık bulmacada hamster çarkı topundan tohumlar fırlatıp aynı olanları birleştirin."
             }
           },
           {
             "key": "pl",
             "value": {
-              "name": "Hamyarn Paws",
+              "name": "Hamseed Pop",
               "tagline": "Wystrzeliwuj ziarenka z chomiczej armaty-kołowrotka i łącz takie same w przytulnej łamigłówce."
             }
           }

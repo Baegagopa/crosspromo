@@ -26,6 +26,8 @@ const COPY = {
     "footer.contact": "문의",
     "footer.privacy": "Bloom Rows 개인정보처리방침",
     "footer.terms": "Bloom Rows 이용약관",
+    "footer.hamseedPrivacy": "햄씨팡 개인정보처리방침",
+    "footer.hamseedTerms": "햄씨팡 이용약관",
     "footer.bizName": "상호",
     "footer.bizOwner": "대표",
     "footer.bizNo": "사업자등록번호",
@@ -71,6 +73,8 @@ const COPY = {
     "footer.contact": "Contact",
     "footer.privacy": "Bloom Rows Privacy Policy",
     "footer.terms": "Bloom Rows Terms of Service",
+    "footer.hamseedPrivacy": "Hamseed Pop Privacy Policy",
+    "footer.hamseedTerms": "Hamseed Pop Terms of Service",
     "footer.bizName": "Business name",
     "footer.bizOwner": "Representative",
     "footer.bizNo": "Business registration no.",
@@ -93,7 +97,8 @@ const COPY = {
 
 // Per-game links that live on this site rather than in the shared feed.
 const PRIVACY_PAGES = {
-  bloomrows: "./bloomrows/privacy.html"
+  bloomrows: "./bloomrows/privacy.html",
+  "hamseed-pop": "./hamseedpop/privacy.html"
 };
 
 const state = {
